@@ -8,6 +8,12 @@
 
 ---
 
+**📌 IMPORTANT:** This repository is for **documentation, bug reports, and feature requests only**. The extension source code is submitted privately to Mozilla Add-ons for security review and is not hosted publicly.
+
+**To install the extension:** Visit [Firefox Add-ons](https://addons.mozilla.org/firefox/) *(coming soon)*
+
+---
+
 ## 🚀 Features
 
 ### 📄 Resume Management
@@ -60,26 +66,13 @@
 
 ## 📥 Installation
 
-### From Mozilla Add-ons (Recommended)
+### From Mozilla Add-ons (Official)
 1. Visit [Resume Assistant on Firefox Add-ons](https://addons.mozilla.org/firefox/) *(coming soon)*
 2. Click **"Add to Firefox"**
 3. Grant requested permissions
 4. Start using!
 
-### From Source (Development)
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/yourusername/resume-assistant-firefox-extension.git
-   cd resume-assistant-firefox-extension
-   ```
-
-2. Open Firefox and navigate to `about:debugging#/runtime/this-firefox`
-
-3. Click **"Load Temporary Add-on"**
-
-4. Select the `manifest.json` file from the cloned directory
-
-5. Extension is now loaded for this session
+> **Note:** This repository is for documentation and issue tracking only. The extension source code is submitted to Mozilla Add-ons for review. Install the official version from Firefox Add-ons for the best experience.
 
 ---
 
@@ -125,7 +118,7 @@ We'd love to hear from you! Here's how to get involved:
 
 ### 🐞 Found a Bug?
 
-**[📝 Report a Bug Here](https://github.com/yourusername/resume-assistant-firefox-extension/issues/new)**
+**[📝 Report a Bug Here](https://github.com/spfcraze/resume-assistant-firefox-extension/issues/new)**
 
 Please include:
 - **Firefox version** (Help → About Firefox)
@@ -155,7 +148,7 @@ Please include:
 
 ### 💡 Have a Suggestion?
 
-**[💭 Request a Feature Here](https://github.com/yourusername/resume-assistant-firefox-extension/issues/new)**
+**[💭 Request a Feature Here](https://github.com/spfcraze/resume-assistant-firefox-extension/issues/new)**
 
 Tell us:
 - **What feature** you'd like to see
@@ -183,7 +176,7 @@ Similar to how Firefox Developer Tools has dark mode
 
 ### 💬 General Questions or Discussions?
 
-**[💭 Start a Discussion](https://github.com/yourusername/resume-assistant-firefox-extension/discussions)**
+**[💭 Start a Discussion](https://github.com/spfcraze/resume-assistant-firefox-extension/discussions)**
 
 Great for:
 - Usage questions ("How do I...?")
@@ -208,65 +201,20 @@ We welcome contributions! Here's how you can help:
 
 1. **🐛 Report bugs** - Help us identify and fix issues
 2. **💡 Suggest features** - Share your ideas for improvements
-3. **📖 Improve documentation** - Fix typos, clarify instructions
-4. **💻 Submit code** - Fix bugs or add features
-5. **🧪 Test** - Try new features and report feedback
-6. **📣 Spread the word** - Share with job-seeking friends!
+3. **📖 Improve documentation** - Fix typos, clarify instructions in this repo
+4. **🧪 Test** - Try new features and report feedback
+5. **📣 Spread the word** - Share with job-seeking friends!
 
-### Development Setup
+> **Note:** This repository is for documentation and issue tracking only. We don't accept code contributions via pull requests. All development is done privately and submitted to Mozilla Add-ons for security review.
 
-1. **Fork this repository** on GitHub
+### How to Help Without Code
 
-2. **Clone your fork:**
-   ```bash
-   git clone https://github.com/YOUR-USERNAME/resume-assistant-firefox-extension.git
-   cd resume-assistant-firefox-extension
-   ```
-
-3. **Create a branch:**
-   ```bash
-   git checkout -b feature/your-feature-name
-   # or
-   git checkout -b fix/bug-description
-   ```
-
-4. **Make your changes:**
-   - All code is plain JavaScript (no build process!)
-   - Test in Firefox: `about:debugging#/runtime/this-firefox`
-   - Load Temporary Add-on → select `manifest.json`
-
-5. **Test thoroughly:**
-   - Upload resumes (PDF, DOCX, TXT)
-   - Test autofill on various job sites
-   - Check application tracking
-   - Verify privacy (no unexpected network requests in DevTools)
-
-6. **Commit and push:**
-   ```bash
-   git add .
-   git commit -m "Brief description of your changes"
-   git push origin feature/your-feature-name
-   ```
-
-7. **Create a Pull Request** on GitHub
-
-### Coding Guidelines
-
-- ✅ **Plain JavaScript** - No TypeScript, no Babel, no build tools
-- ✅ **ES6+ syntax** - Use modern JavaScript features
-- ✅ **Security first** - Use `textContent`/`createElement`, not `innerHTML`
-- ✅ **Privacy focused** - No external requests without explicit user consent
-- ✅ **Comment your code** - Help others understand your logic
-- ✅ **Test on Firefox 79+** - Ensure compatibility
-- ✅ **Follow existing style** - Match the codebase conventions
-
-### Pull Request Process
-
-1. Update documentation if you change functionality
-2. Add comments explaining complex logic
-3. Test on multiple job application sites if touching autofill
-4. Reference any related issues (e.g., "Fixes #123")
-5. Wait for review - we'll provide feedback or merge
+- **Report detailed bugs** with steps to reproduce
+- **Suggest features** with clear use cases
+- **Improve documentation** - fix typos in README, add FAQs
+- **Help other users** in GitHub Discussions
+- **Write tutorials** on how to use specific features
+- **Share feedback** on what works and what doesn't
 
 ---
 
@@ -293,48 +241,20 @@ We welcome contributions! Here's how you can help:
 
 ---
 
-## 📂 Project Structure
+## 📂 Repository Structure
+
+This repository contains documentation only:
 
 ```
 resume-assistant-firefox-extension/
-├── manifest.json              # Extension manifest
-├── background.js              # Background script
-├── consent.html/js           # Privacy consent dialog
-├── upload.html/js            # Resume upload page
-│
-├── popup/                    # Extension popup UI
-│   ├── popup.html
-│   ├── popup.js
-│   └── popup.css
-│
-├── content/                  # Content scripts
-│   └── content.js
-│
-├── js/                       # JavaScript modules
-│   ├── storage.js            # Storage utilities
-│   ├── openrouter.js         # AI integration
-│   ├── autofill-storage.js   # Autofill data
-│   ├── tracker-storage.js    # Application tracking
-│   ├── job-parser.js         # Job description parsing
-│   ├── notifications.js      # Toast notifications
-│   ├── file-parser.js        # Resume file parsing
-│   └── ai-parser.js          # AI response parsing
-│
-├── lib/                      # Third-party libraries
-│   ├── pdfjs.min.js
-│   ├── pdfjs.worker.min.js
-│   └── jszip.min.js
-│
-├── icons/                    # Extension icons
-│   ├── icon-48.png
-│   └── icon-96.png
-│
-└── Documentation
-    ├── PRIVACY_POLICY.md
-    ├── FIREFOX_REVIEW.md
-    ├── THIRD_PARTY_LIBRARIES.md
-    └── SOURCE_CODE_README.md
+├── README.md                  # This file - overview and user guide
+├── PRIVACY_POLICY.md         # Complete privacy policy
+├── FIREFOX_REVIEW.md         # Information for Mozilla reviewers
+├── THIRD_PARTY_LIBRARIES.md  # Third-party library documentation
+└── LICENSE                   # MIT License
 ```
+
+> **Extension source code is not hosted here.** It is submitted directly to Mozilla Add-ons for security review. Users should install the official version from Firefox Add-ons.
 
 ---
 
@@ -406,7 +326,7 @@ See [LICENSE](LICENSE) file for full details.
 - [ ] **Mobile optimization** - Better Firefox for Android experience
 - [ ] **Multi-language support** - Internationalization
 
-**Have another idea?** [Suggest a feature!](https://github.com/yourusername/resume-assistant-firefox-extension/issues/new)
+**Have another idea?** [Suggest a feature!](https://github.com/spfcraze/resume-assistant-firefox-extension/issues/new)
 
 ---
 
@@ -460,9 +380,9 @@ Every star, share, and contribution helps make Resume Assistant better for job s
 
 ## 📞 Contact & Links
 
-- **🐛 Report Bugs:** [GitHub Issues](https://github.com/yourusername/resume-assistant-firefox-extension/issues)
-- **💡 Feature Requests:** [GitHub Issues](https://github.com/yourusername/resume-assistant-firefox-extension/issues)
-- **💬 Discussions:** [GitHub Discussions](https://github.com/yourusername/resume-assistant-firefox-extension/discussions)
+- **🐛 Report Bugs:** [GitHub Issues](https://github.com/spfcraze/resume-assistant-firefox-extension/issues)
+- **💡 Feature Requests:** [GitHub Issues](https://github.com/spfcraze/resume-assistant-firefox-extension/issues)
+- **💬 Discussions:** [GitHub Discussions](https://github.com/spfcraze/resume-assistant-firefox-extension/discussions)
 - **📧 Email:** entri3@aol.com
 - **🦊 Firefox Add-ons:** [View on AMO](https://addons.mozilla.org/firefox/) *(coming soon)*
 
@@ -484,7 +404,7 @@ Every star, share, and contribution helps make Resume Assistant better for job s
 
 **Privacy-focused · User-controlled · Open Source**
 
-[⭐ Star](https://github.com/yourusername/resume-assistant-firefox-extension) · [🐛 Report Bug](https://github.com/yourusername/resume-assistant-firefox-extension/issues) · [💡 Request Feature](https://github.com/yourusername/resume-assistant-firefox-extension/issues)
+[⭐ Star](https://github.com/spfcraze/resume-assistant-firefox-extension) · [🐛 Report Bug](https://github.com/spfcraze/resume-assistant-firefox-extension/issues) · [💡 Request Feature](https://github.com/spfcraze/resume-assistant-firefox-extension/issues)
 
 ---
 
